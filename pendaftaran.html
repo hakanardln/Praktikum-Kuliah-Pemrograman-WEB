@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran</title>
+</head>
+<body>
+    <header>
+        <h1>Pendaftaran</h1>
+    <aside> 
+    <ul> 
+        <li><a href="Kegiatan">Hari</a></li> 
+        <li><a href="Belajar HTML">Senin</a></li> 
+        <li><a href="Belajar CSS">Rabu</a></li> 
+    </ul> 
+    </aside>
+        <nav aria-label="Navigasi utama">
+            <a href="profil.html">Profil</a>
+            <a href="#pendaftaran.html">Pendaftaran</a>
+        </nav>
+    </header>
+
+    <div class="sidebar">
+    <h2>Kegiatan UKM</h2>
+    <table border="1"> 
+        <tr><th>Kegiatan</th><th>Hari</th></tr> 
+        <tr><td>Belajar HTML</td><td>Senin</td></tr> 
+        <tr><td>Belajar CSS</td><td>Rabu</td></tr> 
+    </table>
+
+    <main id="profil">
+    <section aria-labelledby="tentang">
+        <h2 id="tentang">Tentang Pustaka</h2>
+        <p>Pustaka teknologi untuk belajar web devolopment dan keamanan informasi.</p>
+    </section>
+    </main>
+
+    <form>
+        <label>Nama:
+            <input type="text" name="nama" required minlength="3">
+        </label><br>
+
+        <label>Email:
+            <input type="email" name="email" required>
+        </label><br>
+
+        <label>Nomor HP:
+            <input type="tel" name="nomor_hp" pattern="[0-9]{10,15}" required minlength="10">
+        </label><br>
+
+        <label>Password:
+            <input type="password" name="password" required minlength="8" required>
+        </label><br>
+
+        <label>Upload Foto:
+            <input type="file" name="foto" accept="image/*" required>
+        </label>
+        
+        <button type="submit">Daftar</button>
+    </form>
+    <footer>
+        <small>&copy; 2025 PUSTAKA Teknologi</small>
+    </footer>
+</body>
+</html>
